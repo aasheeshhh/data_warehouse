@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+<rect width="1100" height="420" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:23px;font-weight:bold}.n{font-size:15px}.t{font-size:13px;fill:#526078}</style>
+<text x="550" y="45" text-anchor="middle" class="h">Source-to-Gold Data Lineage</text>
+<g stroke-width="2">
+<rect x="20" y="100" width="160" height="260" rx="14" fill="#f7f9fc" stroke="#cbd5e1"/>
+<rect x="220" y="100" width="245" height="260" rx="14" fill="#fff6e9" stroke="#e8a23b"/>
+<rect x="485" y="100" width="245" height="260" rx="14" fill="#f2f5f9" stroke="#94a3b8"/>
+<rect x="750" y="100" width="330" height="260" rx="14" fill="#fff9df" stroke="#d6bd4a"/>
+</g>
+<g text-anchor="middle">
+<text x="100" y="140" class="h">Sources</text><text x="100" y="215" class="n">CRM</text><text x="100" y="285" class="n">ERP</text>
+<text x="342" y="140" class="h">Bronze</text><text x="342" y="205" class="n">crm_sales_details</text><text x="342" y="245" class="n">crm_cust_info</text><text x="342" y="285" class="n">crm_prd_info</text><text x="342" y="325" class="n">3 ERP tables</text>
+<text x="607" y="140" class="h">Silver</text><text x="607" y="205" class="n">Cleaned sales</text><text x="607" y="245" class="n">Cleaned customers</text><text x="607" y="285" class="n">Cleaned products</text><text x="607" y="325" class="n">3 standardized ERP tables</text>
+<text x="915" y="140" class="h">Gold views</text><text x="915" y="215" class="n">fact_sales</text><text x="915" y="265" class="n">dim_customers</text><text x="915" y="315" class="n">dim_products</text>
+</g>
+<g stroke="#526078" stroke-width="3" fill="none"><path d="M180 230 H210 M465 230 H475 M730 230 H740"/><path d="M200 222 L210 230 L200 238 M465 222 L475 230 L465 238 M730 222 L740 230 L730 238"/></g>
+<text x="550" y="395" text-anchor="middle" class="t">CRM + ERP → raw landing → cleansing and standardization → integrated analytical views</text>
+</svg>

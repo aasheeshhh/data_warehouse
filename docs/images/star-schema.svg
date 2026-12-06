@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+<rect width="1100" height="500" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:24px;font-weight:bold}.f{font-size:15px}</style>
+<text x="550" y="45" text-anchor="middle" class="h">Gold Layer — Sales Star Schema</text>
+<g stroke-width="2">
+<rect x="45" y="110" width="280" height="300" rx="14" fill="#eff6ff" stroke="#6b9bd1"/>
+<rect x="775" y="110" width="280" height="300" rx="14" fill="#eff6ff" stroke="#6b9bd1"/>
+<rect x="405" y="150" width="290" height="260" rx="14" fill="#fff7ed" stroke="#d99a43"/>
+</g>
+<g text-anchor="middle"><text x="185" y="150" class="h">dim_customers</text><text x="915" y="150" class="h">dim_products</text><text x="550" y="190" class="h">fact_sales</text></g>
+<g class="f">
+<text x="75" y="205">PK  customer_key</text><text x="75" y="240">customer_id</text><text x="75" y="270">customer_number</text><text x="75" y="300">first_name, last_name</text><text x="75" y="330">country, gender</text><text x="75" y="360">marital_status, birthdate</text>
+<text x="805" y="205">PK  product_key</text><text x="805" y="240">product_id, product_number</text><text x="805" y="270">product_name</text><text x="805" y="300">category, subcategory</text><text x="805" y="330">maintenance, cost</text><text x="805" y="360">product_line, start_date</text>
+<text x="435" y="235">order_number</text><text x="435" y="270">FK  product_key</text><text x="435" y="305">FK  customer_key</text><text x="435" y="340">order_date, shipping_date</text><text x="435" y="375">sales_amount, quantity, price</text>
+</g>
+<g stroke="#64748b" stroke-width="3" fill="none"><path d="M325 260 H365 V305 H405 M775 260 H735 V270 H695"/></g>
+<text x="550" y="465" text-anchor="middle" font-size="14" fill="#64748b">Fact-to-dimension relationships use customer_key and product_key.</text>
+</svg>

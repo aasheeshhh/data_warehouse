@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420">
+<rect width="1100" height="420" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:25px;font-weight:bold}.s{font-size:17px}.t{font-size:14px;fill:#526078}</style>
+<text x="550" y="48" text-anchor="middle" class="h">SQL Server Data Warehouse Architecture</text>
+<text x="550" y="77" text-anchor="middle" class="t">CRM + ERP source extracts transformed through a Medallion architecture</text>
+<g stroke-width="2">
+<rect x="25" y="130" width="170" height="220" rx="15" fill="#f7f9fc" stroke="#cbd5e1"/>
+<rect x="235" y="130" width="245" height="220" rx="15" fill="#fff6e9" stroke="#e8a23b"/>
+<rect x="510" y="130" width="245" height="220" rx="15" fill="#f2f5f9" stroke="#94a3b8"/>
+<rect x="785" y="130" width="290" height="220" rx="15" fill="#fff9df" stroke="#d6bd4a"/>
+</g>
+<g text-anchor="middle">
+<text x="110" y="170" class="h">Sources</text><text x="110" y="225" class="s">CRM CSVs</text><text x="110" y="275" class="s">ERP CSVs</text>
+<text x="357" y="170" class="h">Bronze</text><text x="357" y="220" class="s">Raw landing tables</text><text x="357" y="250" class="t">Full refresh</text><text x="357" y="275" class="t">TRUNCATE + BULK INSERT</text>
+<text x="632" y="170" class="h">Silver</text><text x="632" y="220" class="s">Cleaned tables</text><text x="632" y="250" class="t">Deduplication + standardization</text><text x="632" y="275" class="t">Date and value corrections</text>
+<text x="930" y="170" class="h">Gold</text><text x="930" y="220" class="s">dim_customers</text><text x="930" y="250" class="s">dim_products</text><text x="930" y="280" class="s">fact_sales</text><text x="930" y="315" class="t">Star schema views</text>
+</g>
+<g stroke="#526078" stroke-width="3" fill="none"><path d="M195 240 H225 M480 240 H500 M755 240 H775"/><path d="M215 232 L225 240 L215 248 M490 232 L500 240 L490 248 M765 232 L775 240 L765 248"/></g>
+<text x="550" y="390" text-anchor="middle" class="t">Consumers: BI &amp; reporting • Ad-hoc SQL • Analytics</text>
+</svg>
